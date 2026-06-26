@@ -1,0 +1,15 @@
+timm
+torch
+torchvision
+tqdm
+Cython
+sphinx-glpi-theme
+pytorch-quantization==2.1.3
+ninja
+
+# Pull NVIDIA-hosted wheels directly instead of relying on nvidia-pyindex.
+--extra-index-url https://pypi.nvidia.com
+
+# System tools needed only for hardware metrics:
+# - yosys
+# - OpenSTA executable available as `sta`
