@@ -41,9 +41,6 @@ pip install -q -r requirements.txt
 | `notebooks/cifar10_approximation.ipynb` | CIFAR-10 | Layer-wise approximation on ResNet-18, 10-class |
 | `notebooks/tinyimagenet_approximation.ipynb` | Tiny ImageNet | Layer-wise approximation on ResNet-18, 200-class |
 
-> **Colab users:** use a **CPU runtime** (Runtime → Change runtime type → CPU). AdaPT compiles CPU-only C++ kernels and will crash on GPU runtimes.
-
-
 ### Python API
 
 ```python
